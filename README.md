@@ -62,6 +62,7 @@ air-quality-virtual-sensor/
 ### 실행 결과 확인
 - 모든 표와 그래프는 노트북 안에 출력되고, 그래프는 `figures/` 폴더에 PNG로도 저장됩니다.
 - 난수 시드를 고정했으므로(`random_state=0`) 다시 실행해도 같은 숫자가 나옵니다.
+- 다만 KNNImputer 결과는 실행 환경에 따라 소수점 셋째 자리가 조금 달라질 수 있습니다.
 - 확인한 환경: Python 3.13, pandas 2.2 / 3.0, scikit-learn 1.9, CatBoost 1.2
 
 ## 6. 결과 요약
